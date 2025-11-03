@@ -1,0 +1,1 @@
+console.log("¡Hola Kraio TalentOp.ai! Bienvenido a el primer versionamiento.");
